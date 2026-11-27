@@ -1,0 +1,8 @@
+DENGÔ — CONSULTORIA AFETO | PÁGINA COM PACOTES
+
+1. Os valores de 2, 3 e 4 ambientes são PROPOSTAS para validação interna, ainda não aprovadas comercialmente.
+2. Configure o WhatsApp comercial no fim do arquivo index.html, substituindo const WHATSAPP_NUMBER = '' por número com DDI 55 + DDD, apenas dígitos.
+3. Revise prazos de entrega, tempos de reunião, definição de ambiente, condições de pagamento e autorização de uso das imagens reais antes de divulgar.
+4. Publique a pasta consultoria-afeto inteira, incluindo index.html e assets, em uma hospedagem para sites estáticos.
+5. O site não coleta formulários em servidor; a mensagem é preparada localmente e enviada via WhatsApp.
+6. Configure Meta Pixel/consentimento e eventos para medir conversões, conforme suas necessidades e regras de privacidade.
